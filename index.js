@@ -5,11 +5,12 @@ const window1 = () =>{
     const main1 = document.getElementById('main1')
     const footer1 = document.getElementById('footer1');
     nav1.classList.add('hidden')
-    // header.classList.add('hidden')
+    header1.classList.remove('hidden')
     main1.classList.add('hidden')
     // footer1.classList.add('hidden')
 }
 window1()
+
 const enterWindow = () =>{
     const nav1 = document.getElementById('nav1');
     const header1 = document.getElementById('header1')
@@ -20,6 +21,9 @@ const enterWindow = () =>{
     main1.classList.remove('hidden')
     // footer1.classList.remove('hidden')
 }
+document.getElementById("log_out").addEventListener('click',()=>{
+    window1();
+})
 
 document.getElementById("btn-get-started").addEventListener('click', ()=>{
     const pass = document.getElementById('text-pass').value;
@@ -75,8 +79,8 @@ const displayBtnCategories = (elements) => {
         const div = document.createElement('div');
         // console.log(element)
         div.innerHTML = `
-        <button id="btn-lesson-${element.level_no}" onclick="loadcategoryWiseWords(${element.level_no})" class="btn btn-outline btn-primary"><img class="" src="./assets/fa-book-open.png"
-                        alt="">Lesson-${element.level_no}</button>
+        <button id="btn-lesson-${element.level_no}" onclick="loadcategoryWiseWords(${element.level_no})" class="btn btn-outline btn-primary"><i
+                        class="fa-solid fa-book"></i>Lesson-${element.level_no}</button>
         `
         lessonsBtnContainer.appendChild(div);
 
